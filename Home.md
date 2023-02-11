@@ -1,0 +1,1 @@
+Welcome to the Manacube SVA list + the amount that is in circulation.
